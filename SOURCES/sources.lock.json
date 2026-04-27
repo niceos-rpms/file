@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "file-5.46.tar.gz",
+      "gost12": "352ca06b9e5ff6c660b57011799f0407f6d121439ae9973b2cd5d4a665ea7b42",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "file-5.46.tar.gz",
+      "remote_url": "http://ftp.astron.com/pub/file/file-5.46.tar.gz",
+      "sha256": "c9cc77c7c560c543135edc555af609d5619dbef011997e988ce40a3d75d86088",
+      "size": 1312892,
+      "token": "http://ftp.astron.com/pub/file/file-5.46.tar.gz",
+      "wanted": "file-5.46.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "file",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "5.46-1",
+    "name": "file",
+    "release": "1",
+    "version": "5.46"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "file.spec",
+    "gost12": "afbd4aef8294594c34667d1f440de807d44ecdea49a63fbcf2f198b634bb9eea",
+    "preprocessed_sha256": "dea1fc844e20b1da5a6b31c27c92e9a8151a1ae0e9ead67ce2c4daf05d60ae1e",
+    "sha256": "cfdb3cc51bd27407a43918a2abd80ea45522a0fc89c0a8e3517760945faaccf7"
+  }
+}

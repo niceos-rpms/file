@@ -1,0 +1,99 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:file:file:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "Conflicts": [
+      "toybox < 0.8.2-2"
+    ],
+    "Requires": [
+      "file = 5.46-1",
+      "file-libs = 5.46-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/file@5.46-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "0ef917b169281ccaf868d39154eca2e8c295860535ae2d29cc766712e9ff9ba5",
+  "metadata_format": 2,
+  "package_dir": "file",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/file.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "file-5.46.tar.gz",
+        "gost12": "352ca06b9e5ff6c660b57011799f0407f6d121439ae9973b2cd5d4a665ea7b42",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "file-5.46.tar.gz",
+        "remote_url": "http://ftp.astron.com/pub/file/file-5.46.tar.gz",
+        "sha256": "c9cc77c7c560c543135edc555af609d5619dbef011997e988ce40a3d75d86088",
+        "size": 1312892,
+        "token": "http://ftp.astron.com/pub/file/file-5.46.tar.gz",
+        "wanted": "file-5.46.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "5.46-1",
+    "gost12": "afbd4aef8294594c34667d1f440de807d44ecdea49a63fbcf2f198b634bb9eea",
+    "license": "BSD-2-Clause",
+    "name_tag": "file",
+    "preprocessed_sha256": "dea1fc844e20b1da5a6b31c27c92e9a8151a1ae0e9ead67ce2c4daf05d60ae1e",
+    "release": "1",
+    "sha256": "cfdb3cc51bd27407a43918a2abd80ea45522a0fc89c0a8e3517760945faaccf7",
+    "summary": "File type identification and analysis",
+    "url": "http://www.darwinsys.com/file",
+    "version": "5.46"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "ftp.astron.com",
+      "www.darwinsys.com"
+    ]
+  }
+}

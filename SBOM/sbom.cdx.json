@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.darwinsys.com/file"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-2-Clause"
+          }
+        }
+      ],
+      "name": "file",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "file"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "5.46-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "cfdb3cc51bd27407a43918a2abd80ea45522a0fc89c0a8e3517760945faaccf7"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "0ef917b169281ccaf868d39154eca2e8c295860535ae2d29cc766712e9ff9ba5"
+        }
+      ],
+      "purl": "pkg:rpm/file@5.46-1",
+      "type": "library",
+      "version": "5.46-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c9cc77c7c560c543135edc555af609d5619dbef011997e988ce40a3d75d86088"
+        }
+      ],
+      "name": "file-5.46.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "http://ftp.astron.com/pub/file/file-5.46.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "file-5.46.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.darwinsys.com/file"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-2-Clause"
+          }
+        }
+      ],
+      "name": "file",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "file"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "5.46-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "cfdb3cc51bd27407a43918a2abd80ea45522a0fc89c0a8e3517760945faaccf7"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "0ef917b169281ccaf868d39154eca2e8c295860535ae2d29cc766712e9ff9ba5"
+        }
+      ],
+      "purl": "pkg:rpm/file@5.46-1",
+      "type": "library",
+      "version": "5.46-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

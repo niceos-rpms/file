@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "file",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "5.46-1",
+        "old": "5.46-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "file",
+        "old": "file"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "5.46",
+        "old": "5.46"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "file-5.46.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "cfdb3cc51bd27407a43918a2abd80ea45522a0fc89c0a8e3517760945faaccf7",
+      "exists_in_core": true,
+      "new_sha256": "cfdb3cc51bd27407a43918a2abd80ea45522a0fc89c0a8e3517760945faaccf7",
+      "old_lock_sha256": "cfdb3cc51bd27407a43918a2abd80ea45522a0fc89c0a8e3517760945faaccf7"
+    },
+    "spec_file": "file.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "file",
+  "run_id": "20260427T175349Z"
+}
